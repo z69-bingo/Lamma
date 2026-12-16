@@ -1,0 +1,717 @@
+{
+  "version": 2,
+  "_note": "Demo data. Coordinates are approximate: adjust them from Google Maps.",
+  "center": [
+    35.633,
+    -0.6139
+  ],
+  "spaces": [
+    {
+      "id": "s1",
+      "name": "ملعب كرة القدم المصغّر",
+      "type": "ملعب",
+      "lat": 35.6338,
+      "lng": -0.6125,
+      "capacity": 20,
+      "open": "08:00",
+      "close": "19:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Terrain de mini-foot",
+          "type": "Terrain"
+        },
+        "en": {
+          "name": "Mini football pitch",
+          "type": "Pitch"
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "name": "ملعب كرة السلة",
+      "type": "ملعب",
+      "lat": 35.6343,
+      "lng": -0.6148,
+      "capacity": 24,
+      "open": "08:00",
+      "close": "19:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Terrain de basket",
+          "type": "Terrain"
+        },
+        "en": {
+          "name": "Basketball court",
+          "type": "Court"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "name": "الساحة الخضراء",
+      "type": "ساحة",
+      "lat": 35.6329,
+      "lng": -0.6139,
+      "capacity": 80,
+      "open": "08:00",
+      "close": "18:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Esplanade verte",
+          "type": "Esplanade"
+        },
+        "en": {
+          "name": "Green Square",
+          "type": "Square"
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "name": "المدرج الكبير (A)",
+      "type": "مدرج",
+      "lat": 35.6322,
+      "lng": -0.6151,
+      "capacity": 250,
+      "open": "08:00",
+      "close": "17:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Grand amphithéâtre (A)",
+          "type": "Amphithéâtre"
+        },
+        "en": {
+          "name": "Main Lecture Theatre (A)",
+          "type": "Lecture theatre"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "name": "قاعة المحاضرات B12",
+      "type": "قاعة",
+      "lat": 35.6334,
+      "lng": -0.616,
+      "capacity": 60,
+      "open": "08:00",
+      "close": "18:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Salle de cours B12",
+          "type": "Salle"
+        },
+        "en": {
+          "name": "Lecture Hall B12",
+          "type": "Hall"
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "name": "قاعة المطالعة المركزية",
+      "type": "قاعة",
+      "lat": 35.6326,
+      "lng": -0.613,
+      "capacity": 80,
+      "open": "08:00",
+      "close": "18:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Salle de lecture centrale",
+          "type": "Salle"
+        },
+        "en": {
+          "name": "Central Reading Room",
+          "type": "Hall"
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "name": "قاعة الأنشطة الطلابية",
+      "type": "قاعة",
+      "lat": 35.6318,
+      "lng": -0.6142,
+      "capacity": 40,
+      "open": "09:00",
+      "close": "18:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Salle des activités étudiantes",
+          "type": "Salle"
+        },
+        "en": {
+          "name": "Student Activities Hall",
+          "type": "Hall"
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "name": "حديقة الكلية",
+      "type": "ساحة",
+      "lat": 35.6347,
+      "lng": -0.6133,
+      "capacity": 40,
+      "open": "08:00",
+      "close": "18:00",
+      "bookable": true,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Jardin de la faculté",
+          "type": "Espace vert"
+        },
+        "en": {
+          "name": "Faculty Garden",
+          "type": "Green space"
+        }
+      }
+    },
+    {
+      "id": "r1",
+      "name": "الإقامة الجامعية (U-Cité)",
+      "type": "إقامة جامعية",
+      "lat": 35.6305,
+      "lng": -0.6178,
+      "capacity": 0,
+      "open": "00:00",
+      "close": "23:59",
+      "bookable": false,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Résidence universitaire (Cité U)",
+          "type": "Résidence"
+        },
+        "en": {
+          "name": "University residence (U-Cité)",
+          "type": "Residence"
+        }
+      }
+    },
+    {
+      "id": "y1",
+      "name": "دار الشباب (Maison de Jeunes)",
+      "type": "دار شباب",
+      "lat": 35.636,
+      "lng": -0.618,
+      "capacity": 0,
+      "open": "09:00",
+      "close": "18:00",
+      "bookable": false,
+      "active": true,
+      "i18n": {
+        "fr": {
+          "name": "Maison de Jeunes",
+          "type": "Maison de jeunes"
+        },
+        "en": {
+          "name": "Youth centre (Maison de Jeunes)",
+          "type": "Youth centre"
+        }
+      }
+    }
+  ],
+  "clubs": [
+    {
+      "id": "c1",
+      "name": "نادي البرمجة CodeOran",
+      "about": "ورشات برمجة وذكاء اصطناعي",
+      "i18n": {
+        "fr": {
+          "name": "Club de programmation CodeOran",
+          "about": "Ateliers de programmation et d'IA"
+        },
+        "en": {
+          "name": "CodeOran Coding Club",
+          "about": "Programming and AI workshops"
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "name": "النادي الرياضي",
+      "about": "كرة القدم والكيك بوكسينغ والجري",
+      "i18n": {
+        "fr": {
+          "name": "Club sportif",
+          "about": "Football, kick-boxing et course à pied"
+        },
+        "en": {
+          "name": "Sports Club",
+          "about": "Football, kickboxing and running"
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "name": "النادي الثقافي",
+      "about": "فنون وخط عربي وشطرنج",
+      "i18n": {
+        "fr": {
+          "name": "Club culturel",
+          "about": "Arts, calligraphie arabe et échecs"
+        },
+        "en": {
+          "name": "Cultural Club",
+          "about": "Arts, Arabic calligraphy and chess"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "name": "النادي العلمي",
+      "about": "مسابقات ومحاضرات علمية",
+      "i18n": {
+        "fr": {
+          "name": "Club scientifique",
+          "about": "Concours et conférences scientifiques"
+        },
+        "en": {
+          "name": "Science Club",
+          "about": "Science contests and talks"
+        }
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "مباراة كرة قدم مصغّرة",
+      "kind": "sport",
+      "space_id": "s1",
+      "day_offset": 0,
+      "start": "14:00",
+      "end": "15:00",
+      "price": 0,
+      "seats": 14,
+      "joined": [
+        "أمين",
+        "ياسر",
+        "سارة"
+      ],
+      "host": "طالب سنة ثانية",
+      "host_type": "student",
+      "status": "approved",
+      "free_entry": true,
+      "desc": "مباراة ودية، لا يلزم فريق جاهز. فقط احضر.",
+      "i18n": {
+        "fr": {
+          "title": "Match de mini-foot",
+          "desc": "Match amical, pas besoin d'équipe. Venez simplement.",
+          "host": "Étudiant de 2e année"
+        },
+        "en": {
+          "title": "Mini football match",
+          "desc": "Friendly game, no team needed. Just show up.",
+          "host": "Second-year student"
+        }
+      }
+    },
+    {
+      "id": "a2",
+      "title": "طاولة الشطرنج المفتوحة",
+      "kind": "game",
+      "space_id": "s3",
+      "day_offset": 0,
+      "start": "12:30",
+      "end": "13:30",
+      "price": 0,
+      "seats": 10,
+      "joined": [
+        "نور"
+      ],
+      "host": "النادي الثقافي",
+      "host_type": "club",
+      "status": "approved",
+      "free_entry": true,
+      "desc": "مبتدئون ومحترفون، الرقع متوفرة.",
+      "i18n": {
+        "fr": {
+          "title": "Table d'échecs ouverte",
+          "desc": "Débutants et confirmés, échiquiers fournis."
+        },
+        "en": {
+          "title": "Open chess table",
+          "desc": "Beginners and experts welcome, boards provided."
+        }
+      }
+    },
+    {
+      "id": "a3",
+      "title": "ورشة Python للمبتدئين",
+      "kind": "study",
+      "space_id": "s5",
+      "day_offset": 2,
+      "start": "14:00",
+      "end": "16:00",
+      "price": 0,
+      "seats": 30,
+      "joined": [
+        "ليلى",
+        "كريم"
+      ],
+      "host": "نادي البرمجة CodeOran",
+      "host_type": "club",
+      "status": "approved",
+      "free_entry": false,
+      "desc": "من الصفر إلى أول مشروع. أحضر حاسوبك إن أمكن.",
+      "i18n": {
+        "fr": {
+          "title": "Atelier Python pour débutants",
+          "desc": "De zéro à votre premier projet. Apportez votre ordinateur si possible."
+        },
+        "en": {
+          "title": "Python workshop for beginners",
+          "desc": "From zero to your first project. Bring your laptop if you can."
+        }
+      }
+    },
+    {
+      "id": "a4",
+      "title": "مراجعة مشتركة: الإلكترونيات التناظرية",
+      "kind": "study",
+      "space_id": "s6",
+      "day_offset": 1,
+      "start": "10:00",
+      "end": "11:30",
+      "price": 0,
+      "seats": 8,
+      "joined": [
+        "إيمان"
+      ],
+      "host": "طالب سنة ثالثة",
+      "host_type": "student",
+      "status": "approved",
+      "free_entry": true,
+      "desc": "حل تمارين السلسلة 3 معًا قبل الامتحان.",
+      "i18n": {
+        "fr": {
+          "title": "Révision en groupe : électronique analogique",
+          "desc": "Résolution des exercices de la série 3 avant l'examen.",
+          "host": "Étudiant de 3e année"
+        },
+        "en": {
+          "title": "Group revision: analog electronics",
+          "desc": "Working through problem set 3 together before the exam.",
+          "host": "Third-year student"
+        }
+      }
+    },
+    {
+      "id": "a5",
+      "title": "ورشة الخط العربي",
+      "kind": "culture",
+      "space_id": "s7",
+      "day_offset": 3,
+      "start": "15:00",
+      "end": "16:30",
+      "price": 100,
+      "seats": 20,
+      "joined": [],
+      "host": "النادي الثقافي",
+      "host_type": "club",
+      "status": "approved",
+      "free_entry": false,
+      "desc": "ثمن رمزي للأدوات. الأقلام والورق متوفرة.",
+      "i18n": {
+        "fr": {
+          "title": "Atelier de calligraphie arabe",
+          "desc": "Participation symbolique pour le matériel. Plumes et papier fournis."
+        },
+        "en": {
+          "title": "Arabic calligraphy workshop",
+          "desc": "Small fee for materials. Pens and paper provided."
+        }
+      }
+    },
+    {
+      "id": "a6",
+      "title": "أساسيات الكيك بوكسينغ",
+      "kind": "sport",
+      "space_id": "s3",
+      "day_offset": 1,
+      "start": "16:00",
+      "end": "17:00",
+      "price": 0,
+      "seats": 25,
+      "joined": [
+        "وليد"
+      ],
+      "host": "النادي الرياضي",
+      "host_type": "club",
+      "status": "approved",
+      "free_entry": true,
+      "desc": "حصة تعريفية مجانية: الوقفة والضربات الأساسية والإحماء.",
+      "i18n": {
+        "fr": {
+          "title": "Bases du kick-boxing",
+          "desc": "Séance d'initiation gratuite : garde, frappes de base et échauffement."
+        },
+        "en": {
+          "title": "Kickboxing basics",
+          "desc": "Free intro session: stance, basic strikes and warm-up."
+        }
+      }
+    },
+    {
+      "id": "a7",
+      "title": "مشي جماعي في حديقة الكلية",
+      "kind": "sport",
+      "space_id": "s8",
+      "day_offset": 0,
+      "start": "16:30",
+      "end": "17:15",
+      "price": 0,
+      "seats": 15,
+      "joined": [],
+      "host": "طالبة سنة أولى",
+      "host_type": "student",
+      "status": "approved",
+      "free_entry": true,
+      "desc": "للتعارف وكسر الروتين. 45 دقيقة فقط.",
+      "i18n": {
+        "fr": {
+          "title": "Marche collective au jardin de la faculté",
+          "desc": "Pour faire connaissance et casser la routine. 45 minutes seulement.",
+          "host": "Étudiante de 1re année"
+        },
+        "en": {
+          "title": "Group walk in the faculty garden",
+          "desc": "To meet people and break the routine. Just 45 minutes.",
+          "host": "First-year student"
+        }
+      }
+    },
+    {
+      "id": "a8",
+      "title": "مسابقة ثقافية مصغّرة",
+      "kind": "game",
+      "space_id": "s4",
+      "day_offset": 4,
+      "start": "13:00",
+      "end": "14:30",
+      "price": 0,
+      "seats": 120,
+      "joined": [],
+      "host": "النادي العلمي",
+      "host_type": "club",
+      "status": "pending",
+      "free_entry": true,
+      "desc": "فِرق من كليات مختلفة. طلب بانتظار موافقة الإدارة.",
+      "i18n": {
+        "fr": {
+          "title": "Mini-concours culturel",
+          "desc": "Équipes de différentes facultés. Demande en attente de validation."
+        },
+        "en": {
+          "title": "Mini cultural quiz",
+          "desc": "Teams from different faculties. Request awaiting admin approval."
+        }
+      }
+    }
+  ],
+  "gear": [
+    {
+      "name": "كرة قدم",
+      "place": "مكتب النشاطات الطلابية",
+      "qty": 4,
+      "i18n": {
+        "fr": {
+          "name": "Ballon de foot",
+          "place": "Bureau des activités étudiantes"
+        },
+        "en": {
+          "name": "Football",
+          "place": "Student Activities Office"
+        }
+      },
+      "id": "g1"
+    },
+    {
+      "name": "رقعة شطرنج",
+      "place": "قاعة الأنشطة الطلابية",
+      "qty": 6,
+      "i18n": {
+        "fr": {
+          "name": "Échiquier",
+          "place": "Salle des activités étudiantes"
+        },
+        "en": {
+          "name": "Chessboard",
+          "place": "Student Activities Hall"
+        }
+      },
+      "id": "g2"
+    },
+    {
+      "name": "مضارب تنس الطاولة",
+      "place": "الإقامة الجامعية",
+      "qty": 8,
+      "i18n": {
+        "fr": {
+          "name": "Raquettes de ping-pong",
+          "place": "Résidence universitaire"
+        },
+        "en": {
+          "name": "Table tennis paddles",
+          "place": "University residence"
+        }
+      },
+      "id": "g3"
+    },
+    {
+      "name": "أدوات رسم",
+      "place": "النادي الثقافي",
+      "qty": 10,
+      "i18n": {
+        "fr": {
+          "name": "Matériel de dessin",
+          "place": "Club culturel"
+        },
+        "en": {
+          "name": "Drawing supplies",
+          "place": "Cultural Club"
+        }
+      },
+      "id": "g4"
+    }
+  ],
+  "deals": [
+    {
+      "place": "قاعة رياضية شريكة",
+      "offer": "دخول مخفّض في الساعات الصباحية",
+      "hours": "09:00 – 12:00",
+      "price": 150,
+      "i18n": {
+        "fr": {
+          "place": "Salle de sport partenaire",
+          "offer": "Entrée réduite le matin",
+          "hours": "09:00 – 12:00"
+        },
+        "en": {
+          "place": "Partner gym",
+          "offer": "Reduced entry in the morning",
+          "hours": "09:00 – 12:00"
+        }
+      }
+    },
+    {
+      "place": "مركز ثقافي",
+      "offer": "دخول مجاني بالبطاقة الطلابية",
+      "hours": "وسط الأسبوع",
+      "price": 0,
+      "i18n": {
+        "fr": {
+          "place": "Centre culturel",
+          "offer": "Entrée gratuite avec la carte étudiante",
+          "hours": "En milieu de semaine"
+        },
+        "en": {
+          "place": "Cultural centre",
+          "offer": "Free entry with student card",
+          "hours": "Midweek"
+        }
+      }
+    }
+  ],
+  "businesses": [
+    {
+      "id": "b1",
+      "name": "FitZone Oran",
+      "activity": "قاعة رياضية",
+      "address": "Bd de l'ALN, Oran",
+      "logo": "🏋️"
+    },
+    {
+      "id": "b2",
+      "name": "Café Andalous",
+      "activity": "مقهى",
+      "address": "Rue Larbi Ben M'hidi, Oran",
+      "logo": "☕"
+    },
+    {
+      "id": "b3",
+      "name": "Piscine Olympique d'Oran",
+      "activity": "مسبح",
+      "address": "Complexe Haï Sabah, Oran",
+      "logo": "🏊"
+    }
+  ],
+  "offers": [
+    {
+      "id": "o1",
+      "business_id": "b1",
+      "title": "اشتراك شهري للطلبة",
+      "percent": 30,
+      "start_offset": 0,
+      "end_offset": 90,
+      "active": true,
+      "featured": true,
+      "ad_fee": 5000
+    },
+    {
+      "id": "o2",
+      "business_id": "b2",
+      "title": "مشروب ساخن + حلوى",
+      "percent": 15,
+      "start_offset": 0,
+      "end_offset": 60,
+      "active": true,
+      "featured": false,
+      "ad_fee": 0
+    },
+    {
+      "id": "o3",
+      "business_id": "b3",
+      "title": "دخول المسبح في الصباح",
+      "percent": 25,
+      "start_offset": 0,
+      "end_offset": 45,
+      "active": true,
+      "featured": false,
+      "ad_fee": 0
+    }
+  ],
+  "open_days": [
+    {
+      "id": "d1",
+      "club_id": "c1",
+      "title": "يوم مفتوح: تعرّف على نادي البرمجة",
+      "day_offset": 3,
+      "start": "10:00",
+      "end": "13:00",
+      "place": "ساحة الكلية",
+      "desc": "عروض سريعة ومسابقة صغيرة وتسجيل الأعضاء الجدد."
+    },
+    {
+      "id": "d2",
+      "club_id": "c2",
+      "title": "يوم مفتوح للنادي الرياضي",
+      "day_offset": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "place": "الملعب المصغّر",
+      "desc": "جرّب الأنشطة مجانًا وانضم للفريق."
+    }
+  ],
+  "equipment_requests": [],
+  "club_requests": [],
+  "redemptions": [],
+  "sponsor_requests": []
+}
