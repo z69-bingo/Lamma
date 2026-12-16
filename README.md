@@ -18,8 +18,8 @@ Nous certifions que le code et le prototype ont été réalisés pendant les 24 
 |---|---|---|
 | 🎓 Étudiant | `student@lamma.dz` | `Lamma-Student-2026` |
 | 🏛️ Club | `club1@lamma.dz` | `Lamma-Club-2026` |
-| 🛡️ Administration | `admin@lamma.dz` | `Lamma-Admin-2026` |
-| Activités étudiantes | `activities@lamma.dz` | `Lamma-Act-2026` |
+| 🛡️ Administration | ` dev@lamma.dz ` | ` dev123` |
+| Activités étudiantes | `services@lamma.dz` | `services123` |
 | Services universitaires | `services@lamma.dz` | `Lamma-Serv-2026` |
 
 Autres clubs : `club2@lamma.dz`, `club3@lamma.dz`, `club4@lamma.dz` (même mot de passe que le club).
