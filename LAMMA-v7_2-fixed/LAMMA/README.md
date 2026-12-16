@@ -2,7 +2,29 @@
 **كل نشاط، كل مساحة، في مكان واحد.** · *Chaque activité, chaque espace, au même endroit.* · *Every activity, every space, in one place.*
 
 Bootcamp 1.0 · Campus Reboot (Loisir): interactive campus map + smart assistant. Interface in **العربية / Français / English**.
+## Certification
 
+Nous certifions que le code et le prototype ont été réalisés pendant les 24 heures du hackathon (bibliothèques open source documentées ci-dessous).
+
+## Bibliothèques et services open source utilisés
+
+**Backend (Python)**
+| Bibliothèque | Usage |
+|---|---|
+| [Flask](https://flask.palletsprojects.com/) | API et serveur web |
+| [Gunicorn](https://gunicorn.org/) | Serveur de production |
+| [segno](https://github.com/heuer/segno) | Génération de codes QR |
+| [Pillow](https://python-pillow.org/) et [pillow-heif](https://github.com/bigcat88/pillow_heif) | Traitement des images téléversées |
+| [google-genai](https://github.com/googleapis/python-genai) | Assistant intelligent (Gemini), avec mode hors ligne de secours |
+
+**Frontend**
+| Bibliothèque / service | Usage |
+|---|---|
+| [Leaflet](https://leafletjs.com/) | Carte interactive du campus |
+| OpenStreetMap / CARTO | Fonds de carte |
+| Google Fonts | Polices de caractères |
+
+Toutes ces bibliothèques sont open source et sont utilisées conformément à leurs licences. Le reste du code (logique métier, interface, données de démonstration) a été écrit par l'équipe pendant le hackathon.
 ## Flow
 1. On entry you choose **who you are**: 🎓 Student · 🏛️ Club · 🛡️ Administration.
 2. **Student**: map of activities (filters: free / today / kind, search), detail card, join in one tap, launch an activity, clubs, resources, profile, and the **Guide chatbot**.
